@@ -4,7 +4,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
 # ===== CONFIG - ISI DI SINI / DI ENV KOYEB =====
-TOKEN = os.getenv("8677309280:AAG5Rwcduj_EBYBywCiByp912YxRQNJ3uJ0")  # Token dari BotFather
+TOKEN = os.getenv("8677309280:AAHnamIrzy1Zk4z9cgINC4rMaK5rESJItHc")  # Token dari BotFather
 OCR_API_KEY = os.getenv("K8959552444906388957")  # Key gratis dari ocr.space
 DB = "duit.db"
 
