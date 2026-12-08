@@ -1,0 +1,11 @@
+services:
+    - type: worker
+    name: bot-duit
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+            - key: TOKEN
+        sync: false
+            - key: OCR_API_KEY
+        sync: false
